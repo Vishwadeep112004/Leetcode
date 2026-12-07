@@ -32,22 +32,7 @@ class Solution {
         if(a[n-1]=='H' && a[n-2]=='H')return false;
         int i=0;
         while(i<n)
-        {    {
-        int n=a.size();
-        if(n==1)return a[0]!='H';
-        if(a[0]=='H' && a[1]=='H')return false;
-        if(a[n-1]=='H' && a[n-2]=='H')return false;
-        int i=0;
-        while(i<n)
         {
-            int cnt=0;
-            while(i<n && a[i]=='H')cnt++,i++;
-            if(cnt>2)return false;
-            if(i<n)i++;
-        }
-        return true;
-    }
-
             int cnt=0;
             while(i<n && a[i]=='H')cnt++,i++;
             if(cnt>2)return false;
