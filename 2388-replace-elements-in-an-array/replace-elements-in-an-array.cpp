@@ -18,6 +18,7 @@ public:
             {
                 a[mp[val]]=rep;
                 mp[rep]=mp[val];
+                mp.erase(val);
             }
         }
         return a;
