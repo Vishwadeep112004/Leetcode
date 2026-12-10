@@ -14,12 +14,8 @@ public:
         {
             int val=op[i][0];
             int rep=op[i][1];
-            if(mp.find(val)!=mp.end()) 
-            {
-                a[mp[val]]=rep;
-                mp[rep]=mp[val];
-                mp.erase(val);
-            }
+            a[mp[val]]=rep;
+            mp[rep]=mp[val];
         }
         return a;
     }
