@@ -8,8 +8,7 @@ public:
         {
             sz+=t.size();
             temp+=t;
-            if(sz==s.size() && temp==s)return true;
-            if(sz>s.size())return false;
+            if(sz==s.size())return (temp==s)?true:false;
         }
         return false;
     }
