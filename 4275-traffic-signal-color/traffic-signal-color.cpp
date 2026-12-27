@@ -1,6 +1,9 @@
 class Solution {
 public:
     string trafficSignal(int t) {
-        return (t==0)?"Green":(0<t && t<30)?"Invalid":(t==30)?"Orange":(30<t && t<=90)?"Red":"Invalid";
+        if(t==0)return "Green";
+        if(t==30)return "Orange";
+        if(30<t && t<=90)return "Red";
+        return "Invalid";
     }
 };
